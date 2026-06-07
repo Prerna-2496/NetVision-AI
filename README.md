@@ -34,6 +34,9 @@ React Live Dashboard (NetVision AI)
             ↓
 Real-time Anomaly Detection + Risk Scoring
 ```
+## 🎥 Demo Video
+
+[Click here to watch the demo](https://github.com/user-attachments/assets/fb7c3862-f6d8-4adb-9577-403f3c6258c0)
 
 ---
 

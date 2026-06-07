@@ -193,10 +193,3 @@ NetVision-AI/
 
 ---
 
-<div align="center">
-
-Built with ❤️ — June 2026
-
-⭐ Star this repo if you found it helpful!
-
-</div>

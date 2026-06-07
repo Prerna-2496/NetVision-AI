@@ -1,0 +1,77 @@
+.risk-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 24px;
+  border-radius: 24px;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  box-shadow: var(--shadow-soft);
+
+  height: 100%;
+}
+
+.risk-title {
+  margin: 0 0 14px;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-strong);
+  text-align: center;
+  width: 100%;
+}
+
+.risk-ring {
+  position: relative;
+  width: 220px;
+  height: 220px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.risk-ring svg {
+  transform: rotate(-90deg);
+}
+
+.risk-ring-circle {
+  fill: none;
+  stroke-width: 14;
+  stroke-linecap: round;
+}
+
+.risk-ring-bg {
+  stroke: rgba(255, 255, 255, 0.08);
+}
+
+.risk-ring-progress {
+  stroke: #5af1ff;
+  filter: drop-shadow(0 0 12px rgba(90, 241, 255, 0.4));
+}
+
+/* CENTER TEXT FIX */
+.risk-score {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* 🔥 FIXED NUMBER SIZE HERE */
+.risk-value {
+  font-size: 28px;   /* reduced from 44px */
+  font-weight: 700;
+  color: var(--text-strong);
+  line-height: 1;
+}
+
+.risk-score span {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 4px;
+}

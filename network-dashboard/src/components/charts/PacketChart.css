@@ -1,0 +1,31 @@
+.chart-card {
+  padding: 28px 28px 24px;
+  border-radius: 30px;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  box-shadow: var(--shadow-soft);
+}
+
+.chart-card .panel-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.chart-card .panel-header h2 {
+  margin: 0;
+  font-size: 20px;
+  color: var(--text-strong);
+}
+
+.chart-card .panel-header span {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.rechart-wrapper {
+  width: 100%;
+  min-height: 360px;
+}

@@ -1,0 +1,12 @@
+*.exe
+*.o
+node_modules/
+network-dashboard/node_modules/
+network-dashboard/dist/
+__pycache__/
+*.pyc
+packets.json
+firewall_training_data.csv
+.env
+*.pkl
+dist/
